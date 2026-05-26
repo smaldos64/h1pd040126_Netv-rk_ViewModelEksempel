@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35527.113
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PersonApp.Core", "PersonApp.Core\PersonApp.Core.csproj", "{36035FAF-1E8E-4E87-B76E-23CB52D92700}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PersonApp.Wpf", "PersonApp.Wpf\PersonApp.Wpf.csproj", "{63C27F48-ED5E-44FF-A858-71B25EC6873F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PersonApp.Maui", "PersonApp.Maui\PersonApp.Maui.csproj", "{AFA3FAD2-DB43-47AA-BA70-B517465A47CB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{36035FAF-1E8E-4E87-B76E-23CB52D92700}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{36035FAF-1E8E-4E87-B76E-23CB52D92700}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{36035FAF-1E8E-4E87-B76E-23CB52D92700}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{36035FAF-1E8E-4E87-B76E-23CB52D92700}.Release|Any CPU.Build.0 = Release|Any CPU
+		{63C27F48-ED5E-44FF-A858-71B25EC6873F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{63C27F48-ED5E-44FF-A858-71B25EC6873F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{63C27F48-ED5E-44FF-A858-71B25EC6873F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{63C27F48-ED5E-44FF-A858-71B25EC6873F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AFA3FAD2-DB43-47AA-BA70-B517465A47CB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AFA3FAD2-DB43-47AA-BA70-B517465A47CB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AFA3FAD2-DB43-47AA-BA70-B517465A47CB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AFA3FAD2-DB43-47AA-BA70-B517465A47CB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

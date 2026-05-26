@@ -1,0 +1,32 @@
+﻿using PersonApp.Core.Repositories;
+using PersonApp.Core.ViewModels;
+using System.Text;
+using System.Windows;
+using System.Windows.Controls;
+using System.Windows.Data;
+using System.Windows.Documents;
+using System.Windows.Input;
+using System.Windows.Media;
+using System.Windows.Media.Imaging;
+using System.Windows.Navigation;
+using System.Windows.Shapes;
+
+namespace PersonApp.Wpf
+{
+    /// <summary>
+    /// Interaction logic for MainWindow.xaml
+    /// </summary>
+    public partial class MainWindow : Window
+    {
+        public MainWindow()
+        {
+            InitializeComponent();
+
+            // Her opretter vi den konkrete database/liste-logik
+            IPersonRepository repository = new InMemPersonRepository();
+
+            // Og "foder" vores ViewModel med den
+            DataContext = new MainViewModel(repository);
+        }
+    }
+}

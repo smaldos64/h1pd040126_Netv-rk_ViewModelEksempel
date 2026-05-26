@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="PersonApp.Maui.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="15">
+
+            <VerticalStackLayout Spacing="5">
+                <Label Text="Navn:" FontAttributes="Bold" />
+                <Entry Text="{Binding NytNavn}" Placeholder="Indtast navn" />
+            </VerticalStackLayout>
+
+            <VerticalStackLayout Spacing="5">
+                <Label Text="Email:" FontAttributes="Bold" />
+                <Entry Text="{Binding NyEmail}" Placeholder="Indtast email" Keyboard="Email" />
+            </VerticalStackLayout>
+
+            <Button Text="Tilføj Person" 
+                    Command="{Binding TilfoejPersonCommand}"
+                    HorizontalOptions="Start"
+                    Margin="0,10,0,20"/>
+
+            <CollectionView ItemsSource="{Binding Personer}">
+                <CollectionView.ItemTemplate>
+                    <DataTemplate>
+                        <Grid Padding="10" ColumnDefinitions="*, *">
+                            <Label Grid.Column="0" Text="{Binding Navn}" FontAttributes="Bold"/>
+                            <Label Grid.Column="1" Text="{Binding Email}" HorizontalOptions="End" TextColor="Gray"/>
+                        </Grid>
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+            </CollectionView>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
