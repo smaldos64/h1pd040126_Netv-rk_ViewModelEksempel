@@ -9,6 +9,16 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PersonApp.Wpf", "PersonApp.
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PersonApp.Maui", "PersonApp.Maui\PersonApp.Maui.csproj", "{AFA3FAD2-DB43-47AA-BA70-B517465A47CB}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PersonApp.Avalonia", "PersonApp.Avalonia\PersonApp.Avalonia\PersonApp.Avalonia.csproj", "{D50D147D-A85B-4D51-9008-19B905478B80}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PersonApp.Avalonia.Android", "PersonApp.Avalonia\PersonApp.Avalonia.Android\PersonApp.Avalonia.Android.csproj", "{38E28F6F-2272-4CAC-B702-2ABD65662313}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PersonApp.Avalonia.Desktop", "PersonApp.Avalonia\PersonApp.Avalonia.Desktop\PersonApp.Avalonia.Desktop.csproj", "{25A8BB78-95A2-45E8-84C5-1A238CD17C81}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PersonApp.Avalonia.iOS", "PersonApp.Avalonia\PersonApp.Avalonia.iOS\PersonApp.Avalonia.iOS.csproj", "{CEF5EE4F-8F72-4139-BC4C-01C79034247D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PersonApp.Avalonia.Browser", "PersonApp.Avalonia\PersonApp.Avalonia.Browser\PersonApp.Avalonia.Browser.csproj", "{CD859803-C079-4E4A-9CC4-87681F47F9C9}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -27,6 +37,30 @@ Global
 		{AFA3FAD2-DB43-47AA-BA70-B517465A47CB}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{AFA3FAD2-DB43-47AA-BA70-B517465A47CB}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{AFA3FAD2-DB43-47AA-BA70-B517465A47CB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D50D147D-A85B-4D51-9008-19B905478B80}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D50D147D-A85B-4D51-9008-19B905478B80}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D50D147D-A85B-4D51-9008-19B905478B80}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D50D147D-A85B-4D51-9008-19B905478B80}.Release|Any CPU.Build.0 = Release|Any CPU
+		{38E28F6F-2272-4CAC-B702-2ABD65662313}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{38E28F6F-2272-4CAC-B702-2ABD65662313}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{38E28F6F-2272-4CAC-B702-2ABD65662313}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{38E28F6F-2272-4CAC-B702-2ABD65662313}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{38E28F6F-2272-4CAC-B702-2ABD65662313}.Release|Any CPU.Build.0 = Release|Any CPU
+		{38E28F6F-2272-4CAC-B702-2ABD65662313}.Release|Any CPU.Deploy.0 = Release|Any CPU
+		{25A8BB78-95A2-45E8-84C5-1A238CD17C81}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{25A8BB78-95A2-45E8-84C5-1A238CD17C81}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{25A8BB78-95A2-45E8-84C5-1A238CD17C81}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{25A8BB78-95A2-45E8-84C5-1A238CD17C81}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CEF5EE4F-8F72-4139-BC4C-01C79034247D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CEF5EE4F-8F72-4139-BC4C-01C79034247D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CEF5EE4F-8F72-4139-BC4C-01C79034247D}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{CEF5EE4F-8F72-4139-BC4C-01C79034247D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CEF5EE4F-8F72-4139-BC4C-01C79034247D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CEF5EE4F-8F72-4139-BC4C-01C79034247D}.Release|Any CPU.Deploy.0 = Release|Any CPU
+		{CD859803-C079-4E4A-9CC4-87681F47F9C9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CD859803-C079-4E4A-9CC4-87681F47F9C9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CD859803-C079-4E4A-9CC4-87681F47F9C9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CD859803-C079-4E4A-9CC4-87681F47F9C9}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

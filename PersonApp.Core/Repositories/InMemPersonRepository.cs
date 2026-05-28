@@ -21,6 +21,7 @@ namespace PersonApp.Core.Repositories
 
         public void Gem(Person person)
         {
+            person.Navn = person.Navn.Trim() + " h1pd040126 ´spiser snart frokost !!!";   
             _personer.Add(person);
         }
     }

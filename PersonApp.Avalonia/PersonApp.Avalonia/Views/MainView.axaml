@@ -1,0 +1,44 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:vm="using:PersonApp.Core.ViewModels"
+             mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+             x:Class="PersonApp.Avalonia.Views.MainView"
+             x:DataType="vm:MainViewModel">
+    
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Grid.Row="0" Margin="0,0,0,10">
+            <TextBlock Text="Navn:"/>
+            <TextBox Text="{Binding NytNavn}"/>
+        </StackPanel>
+
+        <StackPanel Grid.Row="1" Margin="0,0,0,10">
+            <TextBlock Text="Email:"/>
+            <TextBox Text="{Binding NyEmail}"/>
+        </StackPanel>
+
+        <Button Grid.Row="2" Content="Tilføj Person" 
+                Command="{Binding TilfoejPersonCommand}" 
+                Padding="10,5" HorizontalAlignment="Left" Margin="0,0,0,20"/>
+
+        <ListBox Grid.Row="3" ItemsSource="{Binding Personer}">
+            <ListBox.ItemTemplate>
+                <DataTemplate>
+                    <StackPanel Orientation="Horizontal">
+                        <TextBlock Text="{Binding Navn}" FontWeight="Bold" Width="150"/>
+                        <TextBlock Text="{Binding Email}" Foreground="Gray"/>
+                    </StackPanel>
+                </DataTemplate>
+            </ListBox.ItemTemplate>
+        </ListBox>
+
+    </Grid>
+</UserControl>
